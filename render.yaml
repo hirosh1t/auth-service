@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: auth-service
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /actuator/health
+    envVars:
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JWT_EXPIRATION_MS
+        value: 86400000
+      - key: SPRING_PROFILES_ACTIVE
+        value: default
