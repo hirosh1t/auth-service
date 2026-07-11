@@ -1,0 +1,37 @@
+# Build output
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+
+# Logs
+*.log
+logs/
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.eclipse/
+.project
+.classpath
+.settings/
+.factorypath
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maven wrapper (optional: keep if using mvnw)
+# .mvn/
+
+# Environment secrets — do NOT commit
+.env
+*.env.local
+
+# Spring Boot dev tools restart trigger
+.reloadtrigger
